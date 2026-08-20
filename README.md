@@ -5,7 +5,7 @@
    2. Kütüphanelerin kurulması
       pip install -r requirements.txt
    3. gemini api key:
-      .env
+      
    4. İlk gemini çağrısı yapılması
 2. RAG
    1. Proje yapısı
